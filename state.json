@@ -21,17 +21,17 @@
  },
  "LS98-100": {
   "name": "Latvija, 100 Latu 1998",
-  "price": "825,90",
+  "price": "924,10",
   "url": "https://rns.lv/monetas/latvijas-monetas/1992-2013/latvija-100-latu-1998?limit=100"
  },
  "LS93-03": {
   "name": "Latvija, 100 Latu 1993, Latvijas Republikai - 75",
-  "price": "117,60",
+  "price": "122,70",
   "url": "https://rns.lv/monetas/latvijas-monetas/1992-2013/latvija-100-latu-1993-latvijas-republikai-75?limit=100"
  },
  "R06699": {
   "name": "Latvija, 1993. gada Banka Baltija zelta medaļa - pāvesta Jaņa Pāvila II vizīte Latvijā",
-  "price": "620,60",
+  "price": "623,40",
   "url": "https://rns.lv/monetas/latvijas-monetas/1992-2013/latvija-1993-gada-banka-baltija-zelta-medala-pavesta-jana-pavila-ii-vizite-latvija?limit=100"
  },
  "LS05-set": {
@@ -116,7 +116,7 @@
  },
  "LS97-02": {
   "name": "Latvija, 20 Latu 1997, Fregate - Gekrönte Ehlendt",
-  "price": "600,70",
+  "price": "603,40",
   "url": "https://rns.lv/monetas/latvijas-monetas/1992-2013/latvija-20-latu-1997-fregate-gekronte-ehlendt?limit=100"
  },
  "2LS2003": {
@@ -236,7 +236,7 @@
  },
  "LS08-06": {
   "name": "Latvija, 20 Latu 2008, Latvijas monēta",
-  "price": "335,00",
+  "price": "340,00",
   "url": "https://rns.lv/monetas/latvijas-monetas/1992-2013/latvija-20-latu-2008-latvijas-moneta?limit=100"
  },
  "LS97-05": {
@@ -714,11 +714,6 @@
   "price": "65,00",
   "url": "https://rns.lv/monetas/latvijas-monetas/1922-1939/latvia-1-santims-1932-6?limit=100"
  },
- "RS00682": {
-  "name": "Latvia, 20 Santīmu 1922",
-  "price": "85,00",
-  "url": "https://rns.lv/monetas/latvijas-monetas/1922-1939/latvia-20-santimu-1922?limit=100"
- },
  "RS00653": {
   "name": "Latvia, 5 Santīmi 1922",
   "price": "85,00",
@@ -738,16 +733,6 @@
   "name": "Latvia, 1 Santims 1928",
   "price": "70,00",
   "url": "https://rns.lv/monetas/latvijas-monetas/1922-1939/latvia-1-santims-1928-6?limit=100"
- },
- "RS00327": {
-  "name": "Latvia, 1 Santims 1928",
-  "price": "150,00",
-  "url": "https://rns.lv/monetas/latvijas-monetas/1922-1939/latvia-1-santims-1928-5?limit=100"
- },
- "RS00530": {
-  "name": "Latvia, 2 santīmi 1937",
-  "price": "130,00",
-  "url": "https://rns.lv/monetas/latvijas-monetas/1922-1939/latvia-2-santimi-1937-15?limit=100"
  },
  "RS00473": {
   "name": "Latvia, 2 santīmi 1937",
